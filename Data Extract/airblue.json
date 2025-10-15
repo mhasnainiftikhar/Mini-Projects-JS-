@@ -1,0 +1,1238 @@
+{
+  "soap:Envelope": {
+    "xmlns:soap": "http://schemas.xmlsoap.org/soap/envelope/",
+    "xmlns:xsi": "http://www.w3.org/2001/XMLSchema-instance",
+    "xmlns:xsd": "http://www.w3.org/2001/XMLSchema",
+    "soap:Body": {
+      "AirLowFareSearchResponse": {
+        "xmlns": "http://zapways.com/air/ota/2.0",
+        "AirLowFareSearchResult": {
+          "EchoToken": "-8586704355136787339",
+          "Version": "1.04",
+          "xmlns": "http://www.opentravel.org/OTA/2003/05",
+          "Success": "",
+          "PricedItineraries": {
+            "PricedItinerary": [
+              {
+                "OriginDestinationRefNumber": "1",
+                "AirItinerary": {
+                  "OriginDestinationOptions": {
+                    "OriginDestinationOption": {
+                      "RPH": "0-0",
+                      "FlightSegment": {
+                        "DepartureDateTime": "2025-10-10T10:00:00",
+                        "ArrivalDateTime": "2025-10-10T11:55:00",
+                        "StopQuantity": "0",
+                        "RPH": "0-0-EF-0-0",
+                        "FlightNumber": "401",
+                        "ResBookDesigCode": "Y",
+                        "Status": "ONTIME",
+                        "DepartureAirport": {
+                          "LocationCode": "LHE"
+                        },
+                        "ArrivalAirport": {
+                          "LocationCode": "KHI"
+                        },
+                        "OperatingAirline": {
+                          "Code": "PA"
+                        },
+                        "Equipment": {
+                          "AirEquipType": "A321"
+                        },
+                        "MarketingAirline": {
+                          "Code": "PA"
+                        }
+                      }
+                    }
+                  }
+                },
+                "AirItineraryPricingInfo": {
+                  "ItinTotalFare": {
+                    "BaseFare": {
+                      "CurrencyCode": "PKR",
+                      "Amount": "31355"
+                    },
+                    "Taxes": {
+                      "Amount": "2145",
+                      "Tax": [
+                        {
+                          "TaxCode": "P2",
+                          "CurrencyCode": "PKR",
+                          "Amount": "1500"
+                        },
+                        {
+                          "TaxCode": "P3",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "PK",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "AD",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "SP",
+                          "CurrencyCode": "PKR",
+                          "Amount": "500"
+                        },
+                        {
+                          "TaxCode": "XZ",
+                          "CurrencyCode": "PKR",
+                          "Amount": "100"
+                        },
+                        {
+                          "TaxCode": "YI",
+                          "CurrencyCode": "PKR",
+                          "Amount": "20"
+                        },
+                        {
+                          "TaxCode": "N9",
+                          "CurrencyCode": "PKR",
+                          "Amount": "25"
+                        }
+                      ]
+                    },
+                    "Fees": {
+                      "Amount": "7000",
+                      "Fee": {
+                        "FeeCode": "Q1",
+                        "CurrencyCode": "PKR",
+                        "Amount": "7000"
+                      }
+                    },
+                    "TotalFare": {
+                      "CurrencyCode": "PKR",
+                      "Amount": "40500"
+                    }
+                  },
+                  "PTC_FareBreakdowns": {
+                    "PTC_FareBreakdown": {
+                      "PassengerTypeQuantity": {
+                        "Code": "ADT",
+                        "Quantity": "1"
+                      },
+                      "PassengerFare": {
+                        "BaseFare": {
+                          "CurrencyCode": "PKR",
+                          "Amount": "31355"
+                        },
+                        "Taxes": {
+                          "Amount": "2145",
+                          "Tax": [
+                            {
+                              "TaxCode": "P2",
+                              "CurrencyCode": "PKR",
+                              "Amount": "1500"
+                            },
+                            {
+                              "TaxCode": "P3",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "PK",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "AD",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "SP",
+                              "CurrencyCode": "PKR",
+                              "Amount": "500"
+                            },
+                            {
+                              "TaxCode": "XZ",
+                              "CurrencyCode": "PKR",
+                              "Amount": "100"
+                            },
+                            {
+                              "TaxCode": "YI",
+                              "CurrencyCode": "PKR",
+                              "Amount": "20"
+                            },
+                            {
+                              "TaxCode": "N9",
+                              "CurrencyCode": "PKR",
+                              "Amount": "25"
+                            }
+                          ]
+                        },
+                        "Fees": {
+                          "Amount": "7000",
+                          "Fee": {
+                            "FeeCode": "Q1",
+                            "CurrencyCode": "PKR",
+                            "Amount": "7000"
+                          }
+                        },
+                        "TotalFare": {
+                          "CurrencyCode": "PKR",
+                          "Amount": "40500"
+                        }
+                      },
+                      "FareInfo": [
+                        {
+                          "DepartureDate": "2025-10-10T00:00:00",
+                          "DepartureAirport": {
+                            "LocationCode": "LHE"
+                          },
+                          "ArrivalAirport": {
+                            "LocationCode": "KHI"
+                          },
+                          "FareInfo": {
+                            "FareBasisCode": "EFTAOWY"
+                          },
+                          "PassengerFare": {
+                            "BaseFare": {
+                              "CurrencyCode": "PKR",
+                              "Amount": "31355"
+                            },
+                            "Taxes": {
+                              "Amount": "2145",
+                              "Tax": [
+                                {
+                                  "TaxCode": "P2",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "1500"
+                                },
+                                {
+                                  "TaxCode": "P3",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "PK",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "AD",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "SP",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "500"
+                                },
+                                {
+                                  "TaxCode": "XZ",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "100"
+                                },
+                                {
+                                  "TaxCode": "YI",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "20"
+                                },
+                                {
+                                  "TaxCode": "N9",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "25"
+                                }
+                              ]
+                            },
+                            "Fees": {
+                              "Amount": "7000",
+                              "Fee": {
+                                "FeeCode": "Q1",
+                                "CurrencyCode": "PKR",
+                                "Amount": "7000"
+                              }
+                            },
+                            "TotalFare": {
+                              "CurrencyCode": "PKR",
+                              "Amount": "40500"
+                            }
+                          }
+                        },
+                        {
+                          "DepartureDate": "2025-10-10T00:00:00",
+                          "RuleInfo": {
+                            "ChargesRules": {
+                              "VoluntaryChanges": {
+                                "Penalty": [
+                                  {
+                                    "HoursBeforeDeparture": "<0",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "5500"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": "<48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "4500"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": ">48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "3500"
+                                  }
+                                ]
+                              },
+                              "VoluntaryRefunds": {
+                                "Penalty": [
+                                  {
+                                    "HoursBeforeDeparture": "<0",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "9000"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": "<48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "6000"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": ">48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "4500"
+                                  }
+                                ]
+                              }
+                            }
+                          },
+                          "DepartureAirport": {
+                            "LocationCode": "LHE"
+                          },
+                          "ArrivalAirport": {
+                            "LocationCode": "KHI"
+                          },
+                          "PassengerFare": {
+                            "FareBaggageAllowance": {
+                              "UnitOfMeasureQuantity": "20",
+                              "UnitOfMeasure": "KGS"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "OriginDestinationRefNumber": "1",
+                "AirItinerary": {
+                  "OriginDestinationOptions": {
+                    "OriginDestinationOption": {
+                      "RPH": "0-0",
+                      "FlightSegment": {
+                        "DepartureDateTime": "2025-10-10T10:00:00",
+                        "ArrivalDateTime": "2025-10-10T11:55:00",
+                        "StopQuantity": "0",
+                        "RPH": "0-0-EX-0-0",
+                        "FlightNumber": "401",
+                        "ResBookDesigCode": "Y",
+                        "Status": "ONTIME",
+                        "DepartureAirport": {
+                          "LocationCode": "LHE"
+                        },
+                        "ArrivalAirport": {
+                          "LocationCode": "KHI"
+                        },
+                        "OperatingAirline": {
+                          "Code": "PA"
+                        },
+                        "Equipment": {
+                          "AirEquipType": "A321"
+                        },
+                        "MarketingAirline": {
+                          "Code": "PA"
+                        }
+                      }
+                    }
+                  }
+                },
+                "AirItineraryPricingInfo": {
+                  "ItinTotalFare": {
+                    "BaseFare": {
+                      "CurrencyCode": "PKR",
+                      "Amount": "33355"
+                    },
+                    "Taxes": {
+                      "Amount": "2145",
+                      "Tax": [
+                        {
+                          "TaxCode": "P2",
+                          "CurrencyCode": "PKR",
+                          "Amount": "1500"
+                        },
+                        {
+                          "TaxCode": "P3",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "PK",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "AD",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "SP",
+                          "CurrencyCode": "PKR",
+                          "Amount": "500"
+                        },
+                        {
+                          "TaxCode": "XZ",
+                          "CurrencyCode": "PKR",
+                          "Amount": "100"
+                        },
+                        {
+                          "TaxCode": "YI",
+                          "CurrencyCode": "PKR",
+                          "Amount": "20"
+                        },
+                        {
+                          "TaxCode": "N9",
+                          "CurrencyCode": "PKR",
+                          "Amount": "25"
+                        }
+                      ]
+                    },
+                    "Fees": {
+                      "Amount": "7000",
+                      "Fee": {
+                        "FeeCode": "Q1",
+                        "CurrencyCode": "PKR",
+                        "Amount": "7000"
+                      }
+                    },
+                    "TotalFare": {
+                      "CurrencyCode": "PKR",
+                      "Amount": "42500"
+                    }
+                  },
+                  "PTC_FareBreakdowns": {
+                    "PTC_FareBreakdown": {
+                      "PassengerTypeQuantity": {
+                        "Code": "ADT",
+                        "Quantity": "1"
+                      },
+                      "PassengerFare": {
+                        "BaseFare": {
+                          "CurrencyCode": "PKR",
+                          "Amount": "33355"
+                        },
+                        "Taxes": {
+                          "Amount": "2145",
+                          "Tax": [
+                            {
+                              "TaxCode": "P2",
+                              "CurrencyCode": "PKR",
+                              "Amount": "1500"
+                            },
+                            {
+                              "TaxCode": "P3",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "PK",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "AD",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "SP",
+                              "CurrencyCode": "PKR",
+                              "Amount": "500"
+                            },
+                            {
+                              "TaxCode": "XZ",
+                              "CurrencyCode": "PKR",
+                              "Amount": "100"
+                            },
+                            {
+                              "TaxCode": "YI",
+                              "CurrencyCode": "PKR",
+                              "Amount": "20"
+                            },
+                            {
+                              "TaxCode": "N9",
+                              "CurrencyCode": "PKR",
+                              "Amount": "25"
+                            }
+                          ]
+                        },
+                        "Fees": {
+                          "Amount": "7000",
+                          "Fee": {
+                            "FeeCode": "Q1",
+                            "CurrencyCode": "PKR",
+                            "Amount": "7000"
+                          }
+                        },
+                        "TotalFare": {
+                          "CurrencyCode": "PKR",
+                          "Amount": "42500"
+                        }
+                      },
+                      "FareInfo": [
+                        {
+                          "DepartureDate": "2025-10-10T00:00:00",
+                          "DepartureAirport": {
+                            "LocationCode": "LHE"
+                          },
+                          "ArrivalAirport": {
+                            "LocationCode": "KHI"
+                          },
+                          "FareInfo": {
+                            "FareBasisCode": "EXTAOWY"
+                          },
+                          "PassengerFare": {
+                            "BaseFare": {
+                              "CurrencyCode": "PKR",
+                              "Amount": "33355"
+                            },
+                            "Taxes": {
+                              "Amount": "2145",
+                              "Tax": [
+                                {
+                                  "TaxCode": "P2",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "1500"
+                                },
+                                {
+                                  "TaxCode": "P3",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "PK",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "AD",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "SP",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "500"
+                                },
+                                {
+                                  "TaxCode": "XZ",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "100"
+                                },
+                                {
+                                  "TaxCode": "YI",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "20"
+                                },
+                                {
+                                  "TaxCode": "N9",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "25"
+                                }
+                              ]
+                            },
+                            "Fees": {
+                              "Amount": "7000",
+                              "Fee": {
+                                "FeeCode": "Q1",
+                                "CurrencyCode": "PKR",
+                                "Amount": "7000"
+                              }
+                            },
+                            "TotalFare": {
+                              "CurrencyCode": "PKR",
+                              "Amount": "42500"
+                            }
+                          }
+                        },
+                        {
+                          "DepartureDate": "2025-10-10T00:00:00",
+                          "RuleInfo": {
+                            "ChargesRules": {
+                              "VoluntaryChanges": {
+                                "Penalty": [
+                                  {
+                                    "HoursBeforeDeparture": "<0",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "3500"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": "<48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "3000"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": ">48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "2000"
+                                  }
+                                ]
+                              },
+                              "VoluntaryRefunds": {
+                                "Penalty": [
+                                  {
+                                    "HoursBeforeDeparture": "<0",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "8000"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": "<48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "5000"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": ">48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "3500"
+                                  }
+                                ]
+                              }
+                            }
+                          },
+                          "DepartureAirport": {
+                            "LocationCode": "LHE"
+                          },
+                          "ArrivalAirport": {
+                            "LocationCode": "KHI"
+                          },
+                          "PassengerFare": {
+                            "FareBaggageAllowance": {
+                              "UnitOfMeasureQuantity": "30",
+                              "UnitOfMeasure": "KGS"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "OriginDestinationRefNumber": "1",
+                "AirItinerary": {
+                  "OriginDestinationOptions": {
+                    "OriginDestinationOption": {
+                      "RPH": "0-1",
+                      "FlightSegment": {
+                        "DepartureDateTime": "2025-10-10T17:30:00",
+                        "ArrivalDateTime": "2025-10-10T19:25:00",
+                        "StopQuantity": "0",
+                        "RPH": "0-1-EF-0-0",
+                        "FlightNumber": "405",
+                        "ResBookDesigCode": "Y",
+                        "Status": "ONTIME",
+                        "DepartureAirport": {
+                          "LocationCode": "LHE"
+                        },
+                        "ArrivalAirport": {
+                          "LocationCode": "KHI"
+                        },
+                        "OperatingAirline": {
+                          "Code": "PA"
+                        },
+                        "Equipment": {
+                          "AirEquipType": "A321"
+                        },
+                        "MarketingAirline": {
+                          "Code": "PA"
+                        }
+                      }
+                    }
+                  }
+                },
+                "AirItineraryPricingInfo": {
+                  "ItinTotalFare": {
+                    "BaseFare": {
+                      "CurrencyCode": "PKR",
+                      "Amount": "31355"
+                    },
+                    "Taxes": {
+                      "Amount": "2145",
+                      "Tax": [
+                        {
+                          "TaxCode": "P2",
+                          "CurrencyCode": "PKR",
+                          "Amount": "1500"
+                        },
+                        {
+                          "TaxCode": "P3",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "PK",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "AD",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "SP",
+                          "CurrencyCode": "PKR",
+                          "Amount": "500"
+                        },
+                        {
+                          "TaxCode": "XZ",
+                          "CurrencyCode": "PKR",
+                          "Amount": "100"
+                        },
+                        {
+                          "TaxCode": "YI",
+                          "CurrencyCode": "PKR",
+                          "Amount": "20"
+                        },
+                        {
+                          "TaxCode": "N9",
+                          "CurrencyCode": "PKR",
+                          "Amount": "25"
+                        }
+                      ]
+                    },
+                    "Fees": {
+                      "Amount": "7000",
+                      "Fee": {
+                        "FeeCode": "Q1",
+                        "CurrencyCode": "PKR",
+                        "Amount": "7000"
+                      }
+                    },
+                    "TotalFare": {
+                      "CurrencyCode": "PKR",
+                      "Amount": "40500"
+                    }
+                  },
+                  "PTC_FareBreakdowns": {
+                    "PTC_FareBreakdown": {
+                      "PassengerTypeQuantity": {
+                        "Code": "ADT",
+                        "Quantity": "1"
+                      },
+                      "PassengerFare": {
+                        "BaseFare": {
+                          "CurrencyCode": "PKR",
+                          "Amount": "31355"
+                        },
+                        "Taxes": {
+                          "Amount": "2145",
+                          "Tax": [
+                            {
+                              "TaxCode": "P2",
+                              "CurrencyCode": "PKR",
+                              "Amount": "1500"
+                            },
+                            {
+                              "TaxCode": "P3",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "PK",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "AD",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "SP",
+                              "CurrencyCode": "PKR",
+                              "Amount": "500"
+                            },
+                            {
+                              "TaxCode": "XZ",
+                              "CurrencyCode": "PKR",
+                              "Amount": "100"
+                            },
+                            {
+                              "TaxCode": "YI",
+                              "CurrencyCode": "PKR",
+                              "Amount": "20"
+                            },
+                            {
+                              "TaxCode": "N9",
+                              "CurrencyCode": "PKR",
+                              "Amount": "25"
+                            }
+                          ]
+                        },
+                        "Fees": {
+                          "Amount": "7000",
+                          "Fee": {
+                            "FeeCode": "Q1",
+                            "CurrencyCode": "PKR",
+                            "Amount": "7000"
+                          }
+                        },
+                        "TotalFare": {
+                          "CurrencyCode": "PKR",
+                          "Amount": "40500"
+                        }
+                      },
+                      "FareInfo": [
+                        {
+                          "DepartureDate": "2025-10-10T00:00:00",
+                          "DepartureAirport": {
+                            "LocationCode": "LHE"
+                          },
+                          "ArrivalAirport": {
+                            "LocationCode": "KHI"
+                          },
+                          "FareInfo": {
+                            "FareBasisCode": "EFTAOWY"
+                          },
+                          "PassengerFare": {
+                            "BaseFare": {
+                              "CurrencyCode": "PKR",
+                              "Amount": "31355"
+                            },
+                            "Taxes": {
+                              "Amount": "2145",
+                              "Tax": [
+                                {
+                                  "TaxCode": "P2",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "1500"
+                                },
+                                {
+                                  "TaxCode": "P3",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "PK",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "AD",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "SP",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "500"
+                                },
+                                {
+                                  "TaxCode": "XZ",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "100"
+                                },
+                                {
+                                  "TaxCode": "YI",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "20"
+                                },
+                                {
+                                  "TaxCode": "N9",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "25"
+                                }
+                              ]
+                            },
+                            "Fees": {
+                              "Amount": "7000",
+                              "Fee": {
+                                "FeeCode": "Q1",
+                                "CurrencyCode": "PKR",
+                                "Amount": "7000"
+                              }
+                            },
+                            "TotalFare": {
+                              "CurrencyCode": "PKR",
+                              "Amount": "40500"
+                            }
+                          }
+                        },
+                        {
+                          "DepartureDate": "2025-10-10T00:00:00",
+                          "RuleInfo": {
+                            "ChargesRules": {
+                              "VoluntaryChanges": {
+                                "Penalty": [
+                                  {
+                                    "HoursBeforeDeparture": "<0",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "5500"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": "<48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "4500"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": ">48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "3500"
+                                  }
+                                ]
+                              },
+                              "VoluntaryRefunds": {
+                                "Penalty": [
+                                  {
+                                    "HoursBeforeDeparture": "<0",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "9000"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": "<48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "6000"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": ">48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "4500"
+                                  }
+                                ]
+                              }
+                            }
+                          },
+                          "DepartureAirport": {
+                            "LocationCode": "LHE"
+                          },
+                          "ArrivalAirport": {
+                            "LocationCode": "KHI"
+                          },
+                          "PassengerFare": {
+                            "FareBaggageAllowance": {
+                              "UnitOfMeasureQuantity": "20",
+                              "UnitOfMeasure": "KGS"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              },
+              {
+                "OriginDestinationRefNumber": "1",
+                "AirItinerary": {
+                  "OriginDestinationOptions": {
+                    "OriginDestinationOption": {
+                      "RPH": "0-1",
+                      "FlightSegment": {
+                        "DepartureDateTime": "2025-10-10T17:30:00",
+                        "ArrivalDateTime": "2025-10-10T19:25:00",
+                        "StopQuantity": "0",
+                        "RPH": "0-1-EX-0-0",
+                        "FlightNumber": "405",
+                        "ResBookDesigCode": "Y",
+                        "Status": "ONTIME",
+                        "DepartureAirport": {
+                          "LocationCode": "LHE"
+                        },
+                        "ArrivalAirport": {
+                          "LocationCode": "KHI"
+                        },
+                        "OperatingAirline": {
+                          "Code": "PA"
+                        },
+                        "Equipment": {
+                          "AirEquipType": "A321"
+                        },
+                        "MarketingAirline": {
+                          "Code": "PA"
+                        }
+                      }
+                    }
+                  }
+                },
+                "AirItineraryPricingInfo": {
+                  "ItinTotalFare": {
+                    "BaseFare": {
+                      "CurrencyCode": "PKR",
+                      "Amount": "33355"
+                    },
+                    "Taxes": {
+                      "Amount": "2145",
+                      "Tax": [
+                        {
+                          "TaxCode": "P2",
+                          "CurrencyCode": "PKR",
+                          "Amount": "1500"
+                        },
+                        {
+                          "TaxCode": "P3",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "PK",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "AD",
+                          "CurrencyCode": "PKR",
+                          "Amount": "0"
+                        },
+                        {
+                          "TaxCode": "SP",
+                          "CurrencyCode": "PKR",
+                          "Amount": "500"
+                        },
+                        {
+                          "TaxCode": "XZ",
+                          "CurrencyCode": "PKR",
+                          "Amount": "100"
+                        },
+                        {
+                          "TaxCode": "YI",
+                          "CurrencyCode": "PKR",
+                          "Amount": "20"
+                        },
+                        {
+                          "TaxCode": "N9",
+                          "CurrencyCode": "PKR",
+                          "Amount": "25"
+                        }
+                      ]
+                    },
+                    "Fees": {
+                      "Amount": "7000",
+                      "Fee": {
+                        "FeeCode": "Q1",
+                        "CurrencyCode": "PKR",
+                        "Amount": "7000"
+                      }
+                    },
+                    "TotalFare": {
+                      "CurrencyCode": "PKR",
+                      "Amount": "42500"
+                    }
+                  },
+                  "PTC_FareBreakdowns": {
+                    "PTC_FareBreakdown": {
+                      "PassengerTypeQuantity": {
+                        "Code": "ADT",
+                        "Quantity": "1"
+                      },
+                      "PassengerFare": {
+                        "BaseFare": {
+                          "CurrencyCode": "PKR",
+                          "Amount": "33355"
+                        },
+                        "Taxes": {
+                          "Amount": "2145",
+                          "Tax": [
+                            {
+                              "TaxCode": "P2",
+                              "CurrencyCode": "PKR",
+                              "Amount": "1500"
+                            },
+                            {
+                              "TaxCode": "P3",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "PK",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "AD",
+                              "CurrencyCode": "PKR",
+                              "Amount": "0"
+                            },
+                            {
+                              "TaxCode": "SP",
+                              "CurrencyCode": "PKR",
+                              "Amount": "500"
+                            },
+                            {
+                              "TaxCode": "XZ",
+                              "CurrencyCode": "PKR",
+                              "Amount": "100"
+                            },
+                            {
+                              "TaxCode": "YI",
+                              "CurrencyCode": "PKR",
+                              "Amount": "20"
+                            },
+                            {
+                              "TaxCode": "N9",
+                              "CurrencyCode": "PKR",
+                              "Amount": "25"
+                            }
+                          ]
+                        },
+                        "Fees": {
+                          "Amount": "7000",
+                          "Fee": {
+                            "FeeCode": "Q1",
+                            "CurrencyCode": "PKR",
+                            "Amount": "7000"
+                          }
+                        },
+                        "TotalFare": {
+                          "CurrencyCode": "PKR",
+                          "Amount": "42500"
+                        }
+                      },
+                      "FareInfo": [
+                        {
+                          "DepartureDate": "2025-10-10T00:00:00",
+                          "DepartureAirport": {
+                            "LocationCode": "LHE"
+                          },
+                          "ArrivalAirport": {
+                            "LocationCode": "KHI"
+                          },
+                          "FareInfo": {
+                            "FareBasisCode": "EXTAOWY"
+                          },
+                          "PassengerFare": {
+                            "BaseFare": {
+                              "CurrencyCode": "PKR",
+                              "Amount": "33355"
+                            },
+                            "Taxes": {
+                              "Amount": "2145",
+                              "Tax": [
+                                {
+                                  "TaxCode": "P2",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "1500"
+                                },
+                                {
+                                  "TaxCode": "P3",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "PK",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "AD",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "0"
+                                },
+                                {
+                                  "TaxCode": "SP",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "500"
+                                },
+                                {
+                                  "TaxCode": "XZ",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "100"
+                                },
+                                {
+                                  "TaxCode": "YI",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "20"
+                                },
+                                {
+                                  "TaxCode": "N9",
+                                  "CurrencyCode": "PKR",
+                                  "Amount": "25"
+                                }
+                              ]
+                            },
+                            "Fees": {
+                              "Amount": "7000",
+                              "Fee": {
+                                "FeeCode": "Q1",
+                                "CurrencyCode": "PKR",
+                                "Amount": "7000"
+                              }
+                            },
+                            "TotalFare": {
+                              "CurrencyCode": "PKR",
+                              "Amount": "42500"
+                            }
+                          }
+                        },
+                        {
+                          "DepartureDate": "2025-10-10T00:00:00",
+                          "RuleInfo": {
+                            "ChargesRules": {
+                              "VoluntaryChanges": {
+                                "Penalty": [
+                                  {
+                                    "HoursBeforeDeparture": "<0",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "3500"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": "<48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "3000"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": ">48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "2000"
+                                  }
+                                ]
+                              },
+                              "VoluntaryRefunds": {
+                                "Penalty": [
+                                  {
+                                    "HoursBeforeDeparture": "<0",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "8000"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": "<48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "5000"
+                                  },
+                                  {
+                                    "HoursBeforeDeparture": ">48",
+                                    "CurrencyCode": "PKR",
+                                    "Amount": "3500"
+                                  }
+                                ]
+                              }
+                            }
+                          },
+                          "DepartureAirport": {
+                            "LocationCode": "LHE"
+                          },
+                          "ArrivalAirport": {
+                            "LocationCode": "KHI"
+                          },
+                          "PassengerFare": {
+                            "FareBaggageAllowance": {
+                              "UnitOfMeasureQuantity": "30",
+                              "UnitOfMeasure": "KGS"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #0f0f0f, #1c1c1c, #000);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.box {
+  background: linear-gradient(145deg, #1a1a1a, #111);
+  border-radius: 20px;
+  padding: 40px;
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.05);
+  width: 400px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.box:hover {
+  transform: scale(1.02);
+}
+
+.qr-header h1 {
+  margin-bottom: 25px;
+  font-size: 24px;
+  color: #00ffcc;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+.input-area {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, select {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background: #2a2a2a;
+  color: #fff;
+  font-size: 14px;
+}
+
+input:focus, select:focus {
+  outline: 2px solid #00ffcc;
+}
+
+.qr-body {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 220px;
+}
+
+.qr-footer {
+  margin-top: 25px;
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+}
+
+.qr-footer button,
+.qr-footer a {
+  background: #00ffcc;
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.qr-footer button:hover,
+.qr-footer a:hover {
+  background: #00ffaa;
+  transform: scale(1.05);
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Airblue Flight Results</title>
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f0f4f8;
+      padding: 30px;
+    }
+    h1 {
+      text-align: center;
+      color: #004b8d;
+      margin-bottom: 20px;
+    }
+    .flight-card {
+      background: white;
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 15px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      display: flex;
+      flex-direction: column;
+    }
+    .flight-info span {
+      font-size: 14px;
+      color: #333;
+    }
+    .price {
+      font-weight: bold;
+      color: #0078d7;
+      font-size: 18px;
+      margin-top: 10px;
+    }
+    button {
+      margin-top: 10px;
+      padding: 8px 12px;
+      border: none;
+      background-color: #0078d7;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #005fa3;
+    }
+    .penalty-box {
+      background: #f9fafb;
+      border-left: 4px solid #0078d7;
+      margin-top: 10px;
+      padding: 10px;
+      display: none;
+      border-radius: 8px;
+    }
+    .penalty-box h4 {
+      margin: 0 0 5px;
+      color: #004b8d;
+    }
+    .penalty-box ul {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Airblue Flight Schedule</h1>
+  <div id="flights"></div>
+  <script src="script.js"></script>
+
+</body>
+</html>
